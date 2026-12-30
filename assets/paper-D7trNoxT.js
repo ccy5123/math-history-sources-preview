@@ -1,0 +1,1 @@
+import"./greek-font-CGKpYbCu.js";import"./katex.min-DaR7dtEO.js";import{t as e}from"./theme-DfnBBpUf.js";import{t}from"./tex-fyDfb0vO.js";/* empty css              */e(document.getElementById(`theme-btn`));for(let e of document.querySelectorAll(`span.math`))e.innerHTML=t(e.textContent??``,e.classList.contains(`display`));

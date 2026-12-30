@@ -1,0 +1,33 @@
+1. Known slips
+  1873 - true = +4.3560764587525150905e-531   1853 - true = +4.3560764587525150905e-531
+  A: term 497, the 0 at place 531 dropped, and +1 at place 533; left (1873) -1.7241379310344827586e-569
+  B: term 29 left out from place 569; left (1873) -5.21937626692642695527176e-602, (1853) -2.5360131e-602
+  Hayes's five digits dropped in term 145 give the same error as B to place 955
+  1873 - 1853 = -2.6833631e-602 (places 602-609)
+  continued fraction of the whole error from place 530: [('2.3e+27', 216497, 497000)]
+  the same after A, from place 569: [('2.3e+29', 50, 29)]
+2. Search: 3311171 slips, each in three variants; 6669841 different errors
+  Controls: planted slips, each class (a-e) drawn equally often, and a further error at place t
+    t = 612: one slip recovered 3 of 3, two slips recovered 0 of 10
+    t = 620: one slip recovered 7 of 7, two slips recovered 0 of 10
+    t = 626: one slip recovered 2 of 2, two slips recovered 0 of 10
+    t = 628: one slip recovered 4 of 4, two slips recovered 0 of 10
+    t = 630: one slip recovered 4 of 4, two slips recovered 10 of 10
+    t = 640: one slip recovered 5 of 5, two slips recovered 10 of 10
+  1873, A goes on, B goes on: error -5.219376266926426e-602
+    one slip, agreeing to 7 figures or more: 0
+    two slips, agreeing to place 628: 0 []
+    fraction with a small denominator: none
+  1873, A goes on, B stops at 609: error -5.219376215202289e-602
+    one slip, agreeing to 7 figures or more: 0
+    two slips, agreeing to place 628: 0 []
+    fraction with a small denominator: none
+  1873, A stops at 609, B goes on: error -5.219376236544133e-602
+    one slip, agreeing to 7 figures or more: 0
+    two slips, agreeing to place 628: 0 []
+    fraction with a small denominator: none
+  1873, A stops at 609, B stops at 609: error -5.219376184819995e-602
+    one slip, agreeing to 7 figures or more: 0
+    two slips, agreeing to place 628: 0 []
+    fraction with a small denominator: none
+  1853: error -2.5360131e-602 known to 7 figures only; single slips agreeing to 6 figures: 0

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>섕크스는 arctan(1/239)의 어디에서 틀렸나 · 수학사 원전 대역 아카이브</title>
+    <meta name="description" content="윌리엄 섕크스는 1873년에 원주율을 707자리까지 발표했지만 528번째 자리부터 틀렸습니다. 그가 원주율을 구하는 데 쓴 arctan(1/239)의 값도 592번째 자리부터 틀렸습니다. 이 오차의 크기는 1947년에 알려졌으나, 까닭을 밝힌 글은 찾지 못했습니다." />
+    <meta property="og:site_name" content="수학사 원전 대역 아카이브" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="섕크스는 arctan(1/239)의 어디에서 틀렸나 · 수학사 원전 대역 아카이브" />
+    <meta property="og:description" content="윌리엄 섕크스는 1873년에 원주율을 707자리까지 발표했지만 528번째 자리부터 틀렸습니다. 그가 원주율을 구하는 데 쓴 arctan(1/239)의 값도 592번째 자리부터 틀렸습니다. 이 오차의 크기는 1947년에 알려졌으나, 까닭을 밝힌 글은 찾지 못했습니다." />
+    <meta property="og:url" content="https://ccy5123.github.io/math-history-sources-preview/papers/shanks-arctan-239/" />
+    <link rel="canonical" href="https://ccy5123.github.io/math-history-sources-preview/papers/shanks-arctan-239/" />
+    <script>try{document.documentElement.dataset.theme=localStorage.getItem("mhs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/greek-font-CGKpYbCu.js"></script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/rolldown-runtime-BLXQ4ufn.js"></script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/katex.min-DaR7dtEO.js"></script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/theme-DfnBBpUf.js"></script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/katex-CrMboW6J.js"></script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/tex-fyDfb0vO.js"></script>
+    <script type="module" crossorigin src="/math-history-sources-preview/assets/paper-D7trNoxT.js"></script>
+    <link rel="stylesheet" crossorigin href="/math-history-sources-preview/assets/greek-font-pcom7PzD.css">
+    <link rel="stylesheet" crossorigin href="/math-history-sources-preview/assets/katex-CQdEgmdq.css">
+    <link rel="stylesheet" crossorigin href="/math-history-sources-preview/assets/theme-DQ84I9rV.css">
+    <link rel="stylesheet" crossorigin href="/math-history-sources-preview/assets/paper-pBQywPiA.css">
+    <link rel="stylesheet" crossorigin href="/math-history-sources-preview/assets/about-CA6Z5OXy.css">
+  </head>
+  <body>
+    <header>
+      <a class="home" href="../">← 파생 논문</a>
+      <button id="theme-btn" class="themebtn"></button>
+    </header>
+    <main>
+      <h1>섕크스는 arctan(1/239)의 어디에서 틀렸나</h1><p class="meta">Chan Young Joe, 2026년 12월 30일, 2판 · 심사 전</p>
+      <p class="meta">바탕 원전: <a href="../../works/shanks-pi-calculation-1853/">수학에 대한 기여: 주로 소수점 아래 607자리까지 구한 원주율</a> (윌리엄 섕크스, 1853년)</p>
+      <p>윌리엄 섕크스는 1873년에 원주율을 707자리까지 발표했지만 528번째 자리부터 틀렸습니다. 그가 원주율을 구하는 데 쓴 arctan(1/239)의 값도 592번째 자리부터 틀렸습니다. 이 오차의 크기는 1947년에 알려졌으나, 까닭을 밝힌 글은 찾지 못했습니다.</p>
+      <p>이 논문은 손셈의 작은 실수 네 개로 그 오류를 설명합니다. 첫째는 239의 31제곱의 역수를 57121(239의 제곱)로 나누다가 586번째 자리에서 나머지 32290을 32299로 두고 계속한 것입니다. 이 실수 하나로 1853년에 발표한 609자리가 모두 나옵니다. 네 실수를 모두 넣고 다시 셈하면 1873년에 인쇄된 709자리 가운데 707자리까지 똑같습니다.</p>
+      <p>실수가 뒤의 항으로 이어진 모양에서 섕크스가 거듭제곱을 따로 한 줄로 이어 셈했다는 것도 알 수 있습니다. 마지막 두 자리와, arctan(1/5)의 602번째 자리부터 생긴 오류는 아직 설명하지 못했습니다.</p>
+      <ul class="files"><li><a href="paper.pdf">PDF (영어, 5쪽)</a></li><li><a href="shanks239.py">arctan(1/239) 프로그램</a></li><li><a href="shanks239.out">그 출력</a></li><li><a href="shanks5.py">arctan(1/5) 탐색 프로그램</a></li><li><a href="shanks5.out">그 출력</a></li></ul>
+      <p class="making"><strong>어떻게 썼나.</strong> 저자의 요청으로 AI(Anthropic의 Claude)가 실수를 찾고 프로그램을 짜고 글의 초안을 썼습니다. 다른 AI가 따로 짠 프로그램으로 두 표를 다시 셈했습니다. 학술지의 심사는 받지 않았고, 사람이 모든 단계를 확인하지도 않았습니다. 부록의 짧은 프로그램으로 결과를 직접 확인할 수 있습니다.</p>
+      <p class="cite">인용: Chan Young Joe, “Where William Shanks went wrong in arctan(1/239)”, 수학사 원전 대역 아카이브, 2판, 2026년 12월 30일, https://ccy5123.github.io/math-history-sources-preview/papers/shanks-arctan-239/<br />글은 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko" target="_blank" rel="noopener license">CC BY-NC-SA 4.0</a>, 프로그램은 MIT입니다.</p>
+      <article class="paper" lang="en"><p class="title">Where William Shanks went wrong in arctan(1/239)</p><p class="meta">Chan Young Joe<br />Independent Researcher, Incheon, Republic of Korea<br />ORCID <a href="https://orcid.org/0009-0007-5822-6714" target="_blank" rel="noopener">0009-0007-5822-6714</a></p>
+<section class="abstract"><h2 class="unnumbered">Abstract</h2>
+<p>William Shanks’s 1853 and 1873 values of arctan(1/239), which he used to compute <span class="math inline">\pi</span>, are wrong from the 592nd decimal. The size of the error has been known since 1947, but we have found no published explanation of it. We show that four simple slips of arithmetic reproduce 707 of his 709 decimals. The first, a remainder too large by 9 in dividing <span class="math inline">1/239^{31}</span> by <span class="math inline">239^2</span>, accounts for all he printed in 1853. The errors also show how he arranged the work.</p>
+</section>
+<h2 id="the-unexplained-error">The unexplained error</h2>
+<p>William Shanks (1812–1882) published 607 decimals of <span class="math inline">\pi</span> in 1853 and 707 in 1873 [1, 2]. He used Machin’s formula <span class="math display">\pi = 16\arctan\tfrac15 - 4\arctan\tfrac1{239}</span> and printed the two arctangents as well, to 609 and then to 709 places. In the <em>Mathematical Gazette</em> of May 1946 D. F. Ferguson asked “Are Shanks’ figures correct?” [3]. They were not: <span class="math inline">\pi</span> is wrong from the 528th place. The trouble there comes from <span class="math inline">\arctan\frac15</span>, and Ferguson, with L. B. Smith and J. W. Wrench, had explained most of it by 1947 [3, 4]. A zero was dropped at place 531 in the term <span class="math inline">1/(497\cdot5^{497})</span>, there is a unit error at place 533, and the term <span class="math inline">1/(29\cdot5^{29})</span> was left out from place 569 onwards. T. A. A. Broadbent told the story in the same journal in 1971 [5].</p>
+<p>The other arctangent is wrong too, from the 592nd place, and this has had much less attention; Broadbent does not mention it. Smith and Wrench reported that Shanks’s value is too large by nearly <span class="math inline">4.77447473\times10^{-592}</span> [4, p. 246], and gave no cause. E. Engert observed in 2012 that the error is not that of a missing term, and concluded that there “must be a calculation error that was carried through from some previous term” [6, p. 5]. B. Hayes, who examined both series in 2014, wrote that this error “remains unexplained” [7, p. 345]; his published notebook tests whether a whole term was left out or counted twice [8]. In the book version of his essay (2017) he speaks of “at least one mistake” in this series, “which I have not tried to track down” [9, p. 185]. An essay of November 2026 still lists it among the unsolved cases [10].</p>
+<p>This note gives an explanation. Four elementary slips, put into an otherwise correct long-hand computation, reproduce 707 of the 709 printed decimals. Without them the computation agrees with Shanks only to place 591. For this series Engert was right in substance: an error was carried through, though from a previous <em>power</em> of <span class="math inline">1/239</span> rather than a previous term.</p>
+<h2 id="two-columns">Two columns</h2>
+<p>The series is <span class="math display">\arctan\frac1{239}=\sum_{n\ \mathrm{odd}}\pm\frac{P_n}{n},\qquad P_n=\frac1{239^n},</span> with the sign <span class="math inline">+</span> for <span class="math inline">n=1,5,9,\dots</span> and <span class="math inline">-</span> for <span class="math inline">n=3,7,11,\dots</span>. A natural way to sum it by hand is to keep two columns. In the first, each power is found from the one before, <span class="math display">P_{n+2}=P_n\div 57121\qquad(57121=239^2).</span> In the second, each power is divided by its <span class="math inline">n</span>.</p>
+<p>The two columns respond differently to a slip. A slip in dividing <span class="math inline">P_n</span> by <span class="math inline">n</span> spoils one term. A slip in forming <span class="math inline">P_{n+2}</span> passes into every later power, and so into every later term.</p>
+<p>A long division produces a remainder at each decimal place. Suppose that in dividing <span class="math inline">P_n</span> by 57121 the remainder at place <span class="math inline">d</span> is written too large by <span class="math inline">c</span>, and that everything afterwards is done correctly. Then <span class="math inline">P_{n+2}</span> is too large by <span class="math inline">c\cdot10^{-d}/57121</span>, and the sum of the series is wrong by <span class="math display">E(n,c,d)=\pm\frac{c}{10^{d}}\left(\frac1{57121\,(n+2)}-\frac1{57121^2\,(n+4)}+\frac1{57121^3\,(n+6)}-\cdots\right),\qquad(1)</span> with the sign belonging to the term <span class="math inline">n+2</span>. The same slip in dividing <span class="math inline">P_n</span> by <span class="math inline">n</span> gives only <span class="math inline">\pm c\cdot10^{-d}/n</span>.</p>
+<h2 id="four-slips">Four slips</h2>
+<p>Let <span class="math inline">e</span> be the printed value of 1873 minus the true value: <span class="math display">e=4.774474730482889345962\ldots\times10^{-592}.</span> If a single slip of the carried kind caused it, then <span class="math inline">e</span> divided by the bracket in (1) must be a small whole number times a power of ten. For <span class="math inline">n=31</span> it is <span class="math inline">9\times10^{-586}</span>, to about 38 significant figures. In the division of <span class="math inline">P_{31}</span> by 57121 the step at place 586 should read <span class="math display">203653-3\times57121=203653-171363=32290,</span> and Shanks went on as if the remainder were 32299.</p>
+<p>Subtracting <span class="math inline">E(31,9,586)</span> leaves a new error some 38 places further on, and the process can be repeated. Table 1 shows the result.</p>
+<div class="wide"><table>
+<caption>The error of 1873 as four slips are removed in turn.</caption>
+<thead>
+<tr class="header">
+<th style="text-align: center;"></th>
+<th style="text-align: left;">Slip</th>
+<th style="text-align: left;">Error left</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"></td>
+<td style="text-align: left;">none</td>
+<td style="text-align: left;"><span class="math inline">+4.7744747\ldots\times10^{-592}</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><span class="math inline">P_{31}\div57121</span>: remainder at place 586 too large by 9; carried on</td>
+<td style="text-align: left;"><span class="math inline">-1.2048192\ldots\times10^{-630}</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><span class="math inline">P_{83}\div83</span>: remainder at place 628 too large by 1; this term only</td>
+<td style="text-align: left;"><span class="math inline">+5.7819287\ldots\times10^{-671}</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><span class="math inline">P_{107}\div57121</span>: remainder at place 665 too large by 36; carried on</td>
+<td style="text-align: left;"><span class="math inline">+2.0000000\ldots\times10^{-688}</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">an extra 2 at place 688, once</td>
+<td style="text-align: left;"><span class="math inline">+7.66\ldots\times10^{-709}</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The second slip can be recognised without a computer. The digits <span class="math inline">1.2048192771084337\ldots</span> are those of <span class="math inline">100/83</span>, and the error at that stage is <span class="math inline">-10^{-628}/83</span> to about forty figures.</p>
+<p>As a check in the other direction we carried out the whole computation forwards, in whole numbers, by the two-column plan, keeping six places more than Shanks printed. We altered only the three remainders of slips 1–3 and added the 2 of slip 4. Table 2 gives the last place to which the result agrees with the printed value.</p>
+<div class="wide"><table>
+<caption>Forward computation against the printed 709 decimals.</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Slips made</th>
+<th style="text-align: center;">none</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">1, 2</th>
+<th style="text-align: center;">1–3</th>
+<th style="text-align: center;">1–4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Agrees to place</td>
+<td style="text-align: center;">591</td>
+<td style="text-align: center;">629</td>
+<td style="text-align: center;">670</td>
+<td style="text-align: center;">687</td>
+<td style="text-align: center;">707</td>
+</tr>
+</tbody>
+</table></div>
+<p>The value of 1853 has 609 decimals (transcribed beside the scan in [11, ch. 3]), and they are the first 609 of the value of 1873. Slip 1 alone reproduces them all. Shanks had about 530 places at the beginning of 1853 and extended them to 609 in March and April [1, p. xvi; 7, p. 345], so slip 1 belongs to those months, as Hayes had already inferred for the error itself. The other three slips lie beyond place 609 and most naturally belong to the extension of 1873.</p>
+<h2 id="could-this-be-an-accident">Could this be an accident?</h2>
+<p>With enough freedom any error can be fitted, so we counted. For every odd <span class="math inline">n</span> up to 299 we asked what wrong amount would explain the whole error left at each stage. We allowed six kinds of slip: in dividing a power by 57121, in dividing it by 239, or in a figure of the power itself, each carried on; and in a single term, on dividing by <span class="math inline">n</span>, by <span class="math inline">239n</span> or by <span class="math inline">57121n</span>. A slip is credible if the wrong amount is close to a whole number of at most four digits, times a power of ten. We took as score the number of figures to which it is close, less the number of digits in the whole number.</p>
+<p>The best scores at the four stages were 37.6, 39.3, 15.5 and 19.4. The same search on 150 random errors gave best scores with median 3.5 and maximum 5.9. At the first and third stages the next best candidates scored only 5.4 and 3.4.</p>
+<p>Put differently, the four slips move the error from place 592 to place 709, some 117 places. The number of choices open to us at each stage was about <span class="math inline">150\times6\times2\times9999</span>, so four stages could buy at most about 29 places by luck. The other 88 are not luck.</p>
+<p>Two of the slips are less sharply located than the others.</p>
+<p><em>Slip 2.</em> Since <span class="math inline">1/83=3/249</span>, and the terms <span class="math inline">n=83</span> and <span class="math inline">n=249</span> have opposite signs, a remainder too <em>small</em> by 3 in the term <span class="math inline">n=249</span> has exactly the same effect. (No other multiple of 83 will do: the next odd one, 415, is far beyond the last term.) We cannot decide between them, though a slip of 1 is simpler.</p>
+<p><em>Slip 4.</em> A wrong 2 at place 688 may have arisen in many terms (<span class="math inline">n=1</span>, 3, 5, …), or in adding the columns. We know its size and place, not where it was made.</p>
+<p>The last two printed decimals are not explained. Our computation ends in …76 and Shanks’s value in …84, about 8 units more. We looked for the cause in his treatment of last figures. The book of 1853 prints every term of the series to 530 places [1, pp. 61–85]. We compared the last four figures of all 111 terms of <span class="math inline">\arctan\frac1{239}</span> with the true values: all are right, and all are simply cut off, though in 63 of them the next figure is 5 or more. But cutting off does not produce the 8 units, whether he kept 709 places or a few more; nor does rounding, in the powers, the terms or both. The difference was never below 7. A further slip in the last places would explain it, but two digits are too little evidence to identify one.</p>
+<h2 id="what-it-tells-us-about-shankss-method">What it tells us about Shanks’s method</h2>
+<p>Shanks printed the terms but did not say how he found them, and Hayes left open whether he divided long decimals or formed the whole numbers <span class="math inline">n\cdot239^n</span> and took reciprocals [7, p. 344; 9, p. 179]. The printed terms stop at place 530, before the first slip, and being correct they cannot decide. The errors can.</p>
+<p>First, slips 1 and 3 were carried on. The whole series in (1) is needed: with its first term alone, the agreement at stage 1 would end after about five figures. So each power was got from the one before. Nor was the error made in a whole number <span class="math inline">239^n</span>, for the smallest possible error in <span class="math inline">239^{33}</span> is one part in <span class="math inline">10^{78}</span>, and this one is about one part in <span class="math inline">10^{511}</span>. It was made far along a decimal fraction.</p>
+<p>Secondly, slip 2 was <em>not</em> carried on. Smith and Wrench found each term from the preceding <em>term</em>, by <span class="math inline">u_{n+2}=n\,u_n/\big((n+2)\,239^2\big)</span> [4, p. 246]. Under that rule a slip in the division that gives the term <span class="math inline">n=83</span> would have passed to the term <span class="math inline">n=85</span>, and would show at about place 635. It does not. At least in the extension of 1873, then, Shanks kept the powers in a column of their own.</p>
+<p>How the pen slipped is a different matter, and here we can only guess. Writing 32299 for 32290 is a single wrong digit, if he divided by 57121 in one step. If instead he divided twice by 239, then at slip 3 the product to be subtracted is <span class="math inline">7\times239=1673</span>, and writing it as 1637 gives a remainder too large by exactly 36 (203 for 167). But such readings are easy to find. In random divisions, an excess of 9 on dividing by 57121 can be put down to one wrong digit or one exchange of neighbours in the dividend, product or remainder 48% of the time, and an excess of 36 on dividing by 239 can 37% of the time. They are not evidence for either way of dividing. The places and sizes of the slips are established; the movements of the pen are not.</p>
+<h2 id="what-is-still-unexplained">What is still unexplained</h2>
+<p>The error in <span class="math inline">\arctan\frac15</span> is not fully understood. When the three known slips are allowed for, the 1873 value still differs from the truth by <span class="math inline">-5.2193762669\ldots\times10^{-602}</span>, the residual found by Smith and Wrench [4, p. 246]. In 1873 Shanks said that he had detected and corrected an error in the value of 1853 [2, p. 318]. The two printed values do differ in places 602–609, as Hayes noted, and he found no simple error that gives either [7, p. 345]. (They differ also in place 75, a misprint of 1873.) For 1853 the residual is <span class="math inline">-2.5360131\times10^{-602}</span> [11, ch. 3, note to par. 5]. The correction doubled the discrepancy.</p>
+<p>Since carried errors had solved one series, we tried them on the other, within limits fixed beforehand. We listed about 3.3 million slips in the terms up to <span class="math inline">n=1011</span>:</p>
+<ul>
+<li><p>false remainders at places 600–606 in dividing by <span class="math inline">n</span>;</p></li>
+<li><p>digits dropped, inserted, repeated or left out, starting at places 590–606;</p></li>
+<li><p>the same operations, and false digits, in the powers <span class="math inline">1/5^n</span> with <span class="math inline">n\ge595</span>, carried on (smaller powers have ended before these places);</p></li>
+<li><p>whole terms omitted, repeated, misplaced or given the wrong sign;</p></li>
+<li><p>errors of up to three digits in a sum.</p></li>
+</ul>
+<p>Each was tried both running on to the end and stopping at place 609. No single slip agrees with the 1873 residual to seven figures, and no pair of slips agrees with it to about place 629. The search recovered every planted single slip and every planted pair when the next error lay at place 630 or later; when the next error lay at place 628 or earlier it recovered none of the pairs. So the search does not exclude three slips close together, and in <span class="math inline">\arctan\frac1{239}</span> the second slip came only 38 places after the first. We leave the problem to the reader.</p>
+<h2 class="unnumbered" id="appendix-checking-the-result">Appendix: checking the result</h2>
+<p>The following Python program prints places 592–709 of the computation without the slips and with them, to be compared with Shanks’s figures.</p>
+<pre><code>G = 715                                   # 709 places and 6 to spare
+def arctan239(slips):
+    p, n, total = 10**G // 239, 1, 0
+    while p:
+        q = p + (10**(G-628) if slips and n == 83 else 0)
+        total += (q // n) * (1 if n % 4 == 1 else -1)
+        if slips and n == 31:  p += 9 * 10**(G-586)
+        if slips and n == 107: p += 36 * 10**(G-665)
+        p, n = p // 239**2, n + 2
+    if slips: total += 2 * 10**(G-688)
+    return str(total // 10**6).zfill(709)
+print(arctan239(False)[591:])
+print(arctan239(True)[591:])
+# Shanks, 1873, places 592-709:
+# 6494 21220 06852 38821 94006 45849 29313 23886 73467 64889 18731 81682
+# 83021 21101 37897 11546 96191 84692 18237 33903 04682 04140 79985 6684</code></pre>
+<h2 class="unnumbered" id="references">References</h2>
+<ol>
+<li><p>W. Shanks, <em>Contributions to Mathematics, Comprising Chiefly the Rectification of the Circle to 607 Places of Decimals</em>, London, 1853.</p></li>
+<li><p>W. Shanks, On the extension of the numerical value of <span class="math inline">\pi</span>, <em>Proc. R. Soc. London</em> <strong>21</strong> (1873), 318–319.</p></li>
+<li><p>D. F. Ferguson, Note 1889: Evaluation of <span class="math inline">\pi</span>. Are Shanks’ figures correct?, <em>Math. Gazette</em> <strong>30</strong> (1946), 89–90, <a href="https://doi.org/10.2307/3608485">doi:<code>10.2307/3608485</code></a>.</p></li>
+<li><p>L. B. Smith, J. W. Wrench and D. F. Ferguson, A new approximation to <span class="math inline">\pi</span>, <em>Math. Tables Aids Comput.</em> <strong>2</strong> (1947), 245–248, <a href="https://doi.org/10.1090/s0025-5718-1947-0690621-x">doi:<code>10.1090/s0025-5718-1947-0690621-x</code></a>.</p></li>
+<li><p>T. A. A. Broadbent, Shanks, Ferguson and <span class="math inline">\pi</span>, <em>Math. Gazette</em> <strong>55</strong> (1971), 243–248, <a href="https://doi.org/10.2307/3614297">doi:<code>10.2307/3614297</code></a>.</p></li>
+<li><p>E. Engert, William Shanks 707 digits, dated 1 January 2012, <a href="https://www.engert.us/erwin/Miscellaneous.html" class="uri">https://www.engert.us/erwin/Miscellaneous.html</a>.</p></li>
+<li><p>B. Hayes, Pencil, paper, and pi, <em>American Scientist</em> <strong>102</strong> (2014), 342–345, <a href="https://doi.org/10.1511/2014.110.342">doi:<code>10.1511/2014.110.342</code></a>.</p></li>
+<li><p>B. Hayes, notebook to [7], <a href="http://bit-player.org/extras/shanks/" class="uri">http://bit-player.org/extras/shanks/</a>.</p></li>
+<li><p>B. Hayes, <em>Foolproof, and Other Mathematical Meditations</em>, MIT Press, 2017, ch. 12, 171–185, <a href="https://doi.org/10.7551/mitpress/11096.003.0013">doi:<code>10.7551/mitpress/11096.003.0013</code></a>.</p></li>
+<li><p>The afterlife of pi, <em>The Pudding</em>, November 2026, <a href="https://pudding.cool/2026/11/pi/" class="uri">https://pudding.cool/2026/11/pi/</a>.</p></li>
+<li><p>W. Shanks, <em>Contributions to Mathematics</em> (1853), selections with scans, transcription, Korean translation and notes, in <em>Suhaksa wonjeon daeyeok akaibeu</em> [Bilingual archive of primary sources in the history of mathematics], <a href="https://ccy5123.github.io/math-history/works/shanks-pi-calculation-1853/" class="uri">https://ccy5123.github.io/math-history/works/shanks-pi-calculation-1853/</a>, seen 30 December 2026.</p></li>
+</ol>
+<h2 class="unnumbered" id="programs-and-origin-of-this-paper">Programs and origin of this paper</h2>
+<p>The programs for Sections 3–6, <code>shanks239.py</code> and <code>shanks5.py</code>, and their output are at <a href="https://ccy5123.github.io/math-history/papers/shanks-arctan-239/" class="uri">https://ccy5123.github.io/math-history/papers/shanks-arctan-239/</a>.</p>
+<p>This paper grew out of the notes to Shanks’s book in the archive [11]. The slips were found, the programs written and the text drafted by Claude, an AI system made by Anthropic, at the request of the author, who runs the archive. A separate AI agent recomputed Tables 1 and 2 with its own code. The paper has not been refereed, and no person has checked every step. The program in the Appendix lets the reader test the main result.</p>
+</article>
+    </main>
+  </body>
+</html>

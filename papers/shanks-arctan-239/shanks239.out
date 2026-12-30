@@ -1,0 +1,77 @@
+1. The printed digits
+  [ok] lengths 709, 709, 707, 609, 609
+  [ok] arctan(1/239): 1853 = first 609 places of 1873
+  arctan(1/5), places where 1853 and 1873 differ: [75, 602, 603, 604, 605, 606, 607, 608, 609]
+  4(4a-b) from the 1873 arctangents (place 75 corrected) against the 1873 pi, places that differ: [460, 461, 462, 513, 514, 515, 609, 610]
+    places 603-614: computed 199511118920, printed 199511008920
+  true arctan(1/5) agrees with 1873 (place 75 corrected) to 529
+2. The error of arctan(1/239)
+  printed value correct to 591 places
+  printed - true = +4.774474730482889345962154837979201350319e-592
+3. Subtracting four slips
+  P_31/57121: remainder at place 586 +9, carried on       slip +4.7744747304828e-592  left -1.2048192771084337349397590e-630
+  P_83/83: +1 at place 628, that term only                slip -1.2048192771084e-630  left +5.7819287408831290291794605e-671
+  P_107/57121: remainder at place 665 +36, carried on     slip +5.7819287408831e-671  left +2.0000000000000000000076613e-688
+  +2 at place 688, once                                   slip +2.0000000000000e-688  left +7.6613063448082757713720749e-709
+4. Forward computation, 6 guard places
+  slips ()            agree with print to place 591
+  slips (1,)          agree with print to place 629
+  slips (1, 2)        agree with print to place 670
+  slips (1, 2, 3)     agree with print to place 687
+  slips (1, 2, 3, 4)  agree with print to place 707
+  computed ...140799856676  printed ...140799856684
+  [ok] 707 places with the four slips
+  [ok] 591 places without them
+  1853: slip 1 alone, computed to 609 places: agree to 609
+  printed - computed, in units of place 709, for the nine combinations of cutting off,
+  rounding and rounding up in powers and terms:
+    0 extra places in powers, 0 in terms: from 9.0 to 12.0
+    1 extra places in powers, 0 in terms: from 10.0 to 11.0
+    2 extra places in powers, 0 in terms: from 10.0 to 11.0
+    1 extra places in powers, 1 in terms: from 7.4 to 7.5
+    2 extra places in powers, 1 in terms: from 7.4 to 7.5
+    2 extra places in powers, 2 in terms: from 7.6 to 7.7
+  1853 printed terms to 530 places: 111 read, 63 with a next figure of 5 or more
+  [ok] every one is simply cut off
+5. Is each slip the only one that fits?  Best six of 900 at each stage
+  error left after 0 slips: +4.77447473048e-592
+     score  37.6  wrong amount 9     carried, dividing by 57121, n = 33
+     score   5.4  wrong amount 5252  carried, digit of the power, n = 11
+     score   4.8  wrong amount 3     carried, dividing by 57121, n = 11
+     score   4.4  wrong amount 15    carried, dividing by 57121, n = 55
+     score   4.3  wrong amount 21    carried, dividing by 57121, n = 77
+     score   4.2  wrong amount 27    carried, dividing by 57121, n = 99
+  error left after 1 slips: -1.20481927710e-630
+     score  39.3  wrong amount 1     one term, dividing by n, n = 83
+     score  39.3  wrong amount 3     one term, dividing by n, n = 249
+     score  37.3  wrong amount 239   one term, dividing by 239n, n = 83
+     score  37.3  wrong amount 717   one term, dividing by 239n, n = 249
+     score   3.8  wrong amount 1     carried, digit of the power, n = 83
+     score   3.8  wrong amount 3     carried, digit of the power, n = 249
+  error left after 2 slips: +5.78192874088e-671
+     score  15.5  wrong amount 36    carried, dividing by 57121, n = 109
+     score   3.4  wrong amount 1451  carried, dividing by 239, n = 105
+     score   2.8  wrong amount 36    one term, dividing by 57121n, n = 109
+     score   2.7  wrong amount 2891  carried, digit of the power, n = 5
+     score   2.7  wrong amount 4799  one term, dividing by n, n = 83
+     score   2.7  wrong amount 611   one term, dividing by 57121n, n = 185
+  error left after 3 slips: +2.00000000000e-688
+     score  19.4  wrong amount 2     one term, dividing by n, n = 1
+     score  19.4  wrong amount 6     one term, dividing by n, n = 3
+     score  19.4  wrong amount 1     one term, dividing by n, n = 5
+     score  19.4  wrong amount 3     one term, dividing by n, n = 15
+     score  19.4  wrong amount 5     one term, dividing by n, n = 25
+     score  19.4  wrong amount 7     one term, dividing by n, n = 35
+  150 random errors, best score each: median 3.5, largest 5.9
+6. The divisions themselves (conjecture about the pen)
+  P_31: digits up to place 586 ...80383383; remainder mod 57121 there 32290; mod 239 25
+  P_107: digits up to place 665 ...07108530; remainder mod 57121 there 46055; mod 239 167
+  slip 1 by 57121  [(586, 'remainder', 32290, 32299, 'one digit'), (587, 'dividend', 322900, 322990, 'one digit')]
+  slip 1 by 239    no single-digit or exchange explanation
+  slip 2, n = 83   [(628, 'product', 581, 580, 'one digit'), (628, 'remainder', 28, 29, 'one digit'), (629, 'dividend', 288, 298, 'one digit'), (629, 'product', 249, 239, 'one digit'), (629, 'remainder', 39, 49, 'one digit'), (630, 'dividend', 391, 491, 'one digit'), (630, 'product', 332, 232, 'one digit')]
+  slip 2, n = 249  [(631, 'product', 1743, 4743, 'one digit')]
+  slip 3 by 57121  no single-digit or exchange explanation
+  slip 3 by 239    [(665, 'product', 1673, 1637, 'two digits exchanged')]
+  random divisions in which +9, dividing by 57121 has a one-figure or exchange reading: 48%
+  random divisions in which +36, dividing by 239 has a one-figure or exchange reading: 37%
+ALL CHECKS PASSED
